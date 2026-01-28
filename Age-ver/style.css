@@ -1,0 +1,35 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #021e3a;
+  color: white;
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid rgb(22, 8, 65);
+  background-color: #3c234d;
+  padding: 10px 20px;
+  margin-top: 120px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: none;
+  background-color: pink;
+  transition: 0.7s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: red;
+  color: white;
+}
